@@ -1,2 +1,22 @@
-# Python-Basics
-My Python learning journey - covers loops, functions, conditions, if-else and basic logic building.
+#Python-Basics🦆
+My Python learning journey - from basics to advanced.
+## 📚 What I am Learning
+- even/odd checker, vowel counter
+- loops, multiplication table, patterns
+- functions & strings
+- sets, tuples & dictionaries
+- small projects
+  
+## 🛠 Skills
+Python, Git & GitHub, Problem Solving
+
+## 🎯 Goal
+To get an internship and become a Python Developer.
+
+## Day 1 Progress
+- Created GitHub account
+- Created first repo Python-Basics
+- Learning GitHub basics
+
+## Connect
+Learning daily and pushing code consistently.
