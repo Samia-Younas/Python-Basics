@@ -17,6 +17,7 @@ To get an internship and become a Python Developer.
 - Created GitHub account
 - Created first repo Python-Basics
 - Learning GitHub basics
+- Built Age_checker.py - Checks if person is Adult/Minor
 
 ## Connect
 Learning daily and pushing code consistently.
