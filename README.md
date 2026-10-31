@@ -23,5 +23,10 @@ To get an internship and become a Python Developer.
 ## 📅 Day 2 Progress
 - Built even_odd.py - Checks whether a number is even or odd
 - Again used the Ternary Operator
+  
+## 📅 Day 3 Progress
+- Built calculator.py
+- Implemented all arithmetic operations: addition, subtraction, division, multiplication, modulus, exponent
+- Added  error handling for ZeroDivisionError (when second value is 0) 
 ## Connect
 Learning daily and pushing code consistently.
