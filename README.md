@@ -27,6 +27,13 @@ To get an internship and become a Python Developer.
 ## 📅 Day 3 Progress
 - Built calculator.py
 - Implemented all arithmetic operations: addition, subtraction, division, multiplication, modulus, exponent
-- Added  error handling for ZeroDivisionError (when second value is 0) 
+- Added  error handling for ZeroDivisionError (when second value is 0)
+
+## 📅 Day 4 Progress
+- Built vowel_consonant_counter.py
+- Using if-else condition, for loop, string function isalpha()
+- Handles spaces, symbols and numbers correctly (does not count them as consonants)
+
 ## Connect
 Learning daily and pushing code consistently.
+
