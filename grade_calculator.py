@@ -1,4 +1,4 @@
-1
+n=1
 total=0
 print("Each subject carries 100 marks.")
 while(n<6):
