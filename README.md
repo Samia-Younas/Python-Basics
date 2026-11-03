@@ -34,12 +34,18 @@ To get an internship and become a Python Developer.
 - Using if-else condition, for loop, string function isalpha()
 - Handles spaces, symbols and numbers correctly (does not count them as consonants)
 
-  ## 📅 Day 5 Progress
+ ## 📅 Day 5 Progress
   - Built grade_calculator.py
   - A simple Python program to calculate percentage and grade from marks of 5 subjects.
   - Implemented grade logic using if-elif-else ladder (A+ to F)
   - Used while loop to take input and calculate total percentage
 
-## Connect
+ ## 📅 Day 6 Progress
+- Built prime_checker.py
+- A simple Python program to check if a number is prime or not
+- Implemented logic using if-elif-else ladder and for-else loop
+- Handles 0, 1, 2 and negative numbers correctly (does not count them as prime)
+  
+ ## Connect
 Learning daily and pushing code consistently.
 
