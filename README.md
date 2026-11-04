@@ -38,6 +38,7 @@ To get an internship and become a Python Developer.
   - Built grade_calculator.py
   - A simple Python program to calculate percentage and grade from marks of 5 subjects.
   - Implemented grade logic using if-elif-else ladder (A+ to F)
+  - Handles out-of-range input correctly (marks must be 0-100, invalid input asks again)
   - Used while loop to take input and calculate total percentage
 
  ## 📅 Day 6 Progress
