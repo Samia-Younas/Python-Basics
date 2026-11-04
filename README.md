@@ -45,6 +45,13 @@ To get an internship and become a Python Developer.
 - A simple Python program to check if a number is prime or not
 - Implemented logic using if-elif-else ladder and for-else loop
 - Handles 0, 1, 2 and negative numbers correctly (does not count them as prime)
+
+## 📅 Day 7 Progress
+- Built palindrome_checker.py
+- A simple Python program to check if a string is palindrom or not
+- Implemented logic using .lower() for case-insensitivity and [::-1] slicing for reversing
+- Handles uppercase, lowercase and mixed-case inputs correctly (e.g. , Madam is counted as palindrome)
+  
   
  ## Connect
 Learning daily and pushing code consistently.
