@@ -3,8 +3,11 @@ total=0
 print("Each subject carries 100 marks.")
 while(n<6):
   marks=float(input(f"What are marks of subject{n}?"))
-  total=total+marks
-  n=n+1
+  if marks<=100 and marks>-1:
+      total=total+marks
+      n=n+1
+  else:
+       print("Invalid marks! Please enter between 0 to 100.")
 percentage=(total/500)*100
 print(f"Student scored {percentage}%")
 if percentage>=90:
@@ -21,6 +24,7 @@ elif percentage>=40:
   print("Student got E grade.")
 else:
   print("Student got F grade.")
+  
   
   
   
