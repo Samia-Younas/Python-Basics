@@ -49,9 +49,14 @@ To get an internship and become a Python Developer.
 
 ## 📅 Day 7 Progress
 - Built palindrome_checker.py
-- A simple Python program to check if a string is palindrom or not
+- A simple Python program to check if a string is palindrome or not
 - Implemented logic using .lower() for case-insensitivity and [::-1] slicing for reversing
 - Handles uppercase, lowercase and mixed-case inputs correctly (e.g. , Madam is counted as palindrome)
+
+## 📅 Day 8 Progress
+- Built second_largest.py
+- Implemented logic without using max() or sort()
+- Handles negative numbers correctly using float('-inf')
   
   
  ## Connect
