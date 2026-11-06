@@ -58,7 +58,12 @@ To get an internship and become a Python Developer.
 - Implemented logic without using max() or sort()
 - Handles negative numbers correctly using float('-inf')
   
-  
+## 📅 Day 9 Progress
+- Built find_student.py
+- A simple Python program to check if a student is present in a list or not
+- Implemented logic using .lower() for case insensitivity and for-else loop
+- Handles uppercase, lowercase and mixed-case inputs correctiy (e.g Sana, SANA, sana)
+- Only found students are added to the new list  
  ## Connect
 Learning daily and pushing code consistently.
 
