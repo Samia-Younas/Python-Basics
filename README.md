@@ -63,7 +63,14 @@ To get an internship and become a Python Developer.
 - A simple Python program to check if a student is present in a list or not
 - Implemented logic using .lower() for case insensitivity and for-else loop
 - Handles uppercase, lowercase and mixed-case inputs correctiy (e.g Sana, SANA, sana)
-- Only found students are added to the new list  
+- Only found students are added to the new list
+
+## 📅 Day 10 Progress
+- Built check_capital_letter.py
+- A simple Python program to check if a string starts with a capital letter or not
+- Implemented logic using slicing s[0:1] and .upper() for comparision
+- Handles uppercase and lowercase inputs correctly(e.g. Ali vs ali)
+    
  ## Connect
 Learning daily and pushing code consistently.
 
