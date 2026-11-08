@@ -68,9 +68,14 @@ To get an internship and become a Python Developer.
 ## 📅 Day 10 Progress
 - Built check_capital_letter.py
 - A simple Python program to check if a string starts with a capital letter or not
-- Implemented logic using slicing s[0:1] and .upper() for comparision
+- Implemented logic using slicing s[0:1] and .upper() for comparison
 - Handles uppercase and lowercase inputs correctly(e.g. Ali vs ali)
-    
+
+## 📅 Day 11 Progress
+- Built temperature_converter.py
+- A simple Python program to convert temperature from celsius to fahrenheit and vice versa
+- Implemented logic using match case
+- Handles invalid input 
  ## Connect
 Learning daily and pushing code consistently.
 
