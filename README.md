@@ -75,7 +75,12 @@ To get an internship and become a Python Developer.
 - Built temperature_converter.py
 - A simple Python program to convert temperature from celsius to fahrenheit and vice versa
 - Implemented logic using match case
-- Handles invalid input 
+- Handles invalid input
+
+## 📅 Day 12 Progress
+- Built fever_checker.py
+- A simple Python program to check fever on basis of given temperature
+- Implemented logic using if-elif-else and function
  ## Connect
 Learning daily and pushing code consistently.
 
