@@ -81,6 +81,11 @@ To get an internship and become a Python Developer.
 - Built fever_checker.py
 - A simple Python program to check fever on basis of given temperature
 - Implemented logic using if-elif-else and function
+
+## 📅 Day 13 Progress
+- Built swap_two_numbers.py
+- A simple Python program  swap the values of  two variables  without using third variable
+  
  ## Connect
 Learning daily and pushing code consistently.
 
