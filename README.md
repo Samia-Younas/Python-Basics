@@ -85,7 +85,11 @@ To get an internship and become a Python Developer.
 ## 📅 Day 13 Progress
 - Built swap_two_numbers.py
 - A simple Python program  swap the values of  two variables  without using third variable
-  
+
+## 📅 Day 14 Progress
+- Built multiplication_table.py
+- A simple Python program to print table of a number
+- Implemented using function and for loop
  ## Connect
 Learning daily and pushing code consistently.
 
