@@ -90,6 +90,11 @@ To get an internship and become a Python Developer.
 - Built multiplication_table.py
 - A simple Python program to print table of a number
 - Implemented using function and for loop
+
+## 📅 Day 15 Progress
+- Built factorial.py
+- A simple Python program to calculate factorial of a number passed as parameter in function call
+- Implemented using function and for loop
  ## Connect
 Learning daily and pushing code consistently.
 
