@@ -95,6 +95,12 @@ To get an internship and become a Python Developer.
 - Built factorial.py
 - A simple Python program to calculate factorial of a number passed as parameter in function call
 - Implemented using function and for loop
+
+## 📅 Day 16 Progress
+- Built list_of_fruits.py
+- A simple Python program to take input fruits in a list and print first and last fruit
+- Implemented using input(), for loop and list indexing
+  
  ## Connect
 Learning daily and pushing code consistently.
 
