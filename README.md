@@ -100,6 +100,12 @@ To get an internship and become a Python Developer.
 - Built list_of_fruits.py
 - A simple Python program to take input fruits in a list and print first and last fruit
 - Implemented using input(), for loop and list indexing
+
+## 📅 Day 17 Progress
+- Built marks_average.py
+- A simple Python program to take input marks in a list, calculate average marks, find minimum and maximum marks
+- Implemented using input(), for loop and comparison operator
+- Fixed bug: Changed range(2,5) to range(1,5) so minimum check does not skip index
   
  ## Connect
 Learning daily and pushing code consistently.
