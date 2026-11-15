@@ -106,7 +106,13 @@ To get an internship and become a Python Developer.
 - A simple Python program to take input marks in a list, calculate average marks, find minimum and maximum marks
 - Implemented using input(), for loop and comparison operator
 - Fixed bug: Changed range(2,5) to range(1,5) so minimum check does not skip index
-  
+
+## 📅 Day 18 Progress
+- Built friends_list.py
+- A simple Python program to take friends names in a list , add one friend using append() and removing last friend using pop()
+- Implemented using list, input(), append() and pop()
+- Fixed bug: Changed comment from remove() to pop() and student to friend so comment matches code
+    
  ## Connect
 Learning daily and pushing code consistently.
 
