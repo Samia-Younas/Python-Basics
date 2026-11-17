@@ -117,6 +117,12 @@ To get an internship and become a Python Developer.
 - Built even_odd_from_list.py
 - A simple Python program to find even and odd numbers from a list
 - Implemented using if and modulus operator (%)
+
+## 📅 Day 20 Progress
+- Built marks_tuple.py
+- A simple Python program to input marks and store values in tuple
+- Implemented using input(), append(), tuple() and for loop
+
   
  ## Connect
 Learning daily and pushing code consistently.
