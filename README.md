@@ -123,6 +123,10 @@ To get an internship and become a Python Developer.
 - A simple Python program to input marks and store values in tuple
 - Implemented using input(), append(), tuple() and for loop
 
+## 📅 Day 21 Progress
+- Built tuples.py
+- A simple Python program to store student data in a tuple and unpack it
+- Implemented using tuple creation, unpacking, and print()
   
  ## Connect
 Learning daily and pushing code consistently.
