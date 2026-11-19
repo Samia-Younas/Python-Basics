@@ -127,6 +127,12 @@ To get an internship and become a Python Developer.
 - Built tuples.py
 - A simple Python program to store student data in a tuple and unpack it
 - Implemented using tuple creation, unpacking, and print()
+
+## 📅 Day 22 Progress
+- Built time_converter.py
+- A simple Python program to convert seconds into hours, minutes and remaining  seconds
+- Implemented using input(), floor division operator (//) and modulus operator (%)
+- Fixed bug: Changed division operator (/) to floor division operator (//)
   
  ## Connect
 Learning daily and pushing code consistently.
