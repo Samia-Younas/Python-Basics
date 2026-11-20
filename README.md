@@ -133,6 +133,11 @@ To get an internship and become a Python Developer.
 - A simple Python program to convert seconds into hours, minutes and remaining  seconds
 - Implemented using input(), floor division operator (//) and modulus operator (%)
 - Fixed bug: Changed division operator (/) to floor division operator (//)
+
+## 📅 Day 23 Progress
+- Built sum_of_armstrong_numbers.py
+- A simple Python program to sum armstrong numbers till a given number
+- Implemented using function() and while-else
   
  ## Connect
 Learning daily and pushing code consistently.
