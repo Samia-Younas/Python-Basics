@@ -138,6 +138,11 @@ To get an internship and become a Python Developer.
 - Built sum_of_armstrong_numbers.py
 - A simple Python program to sum armstrong numbers till a given number
 - Implemented using function() and while-else
+
+## 📅 Day 24 Progress
+- Built topper.py
+- A simple Python program to input name and marks and insert in dictionary, also find student with higest marks
+- Implemented using input(), for loop, dictionary()
   
  ## Connect
 Learning daily and pushing code consistently.
