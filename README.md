@@ -141,9 +141,15 @@ To get an internship and become a Python Developer.
 
 ## 📅 Day 24 Progress
 - Built topper.py
-- A simple Python program to input name and marks and insert in dictionary, also find student with higest marks
+- A simple Python program to input name and marks and insert in dictionary, also find
+  student with higest marks
 - Implemented using input(), for loop, dictionary()
-  
+
+## 📅 Day 25 Progress
+- Built letter_counter.py
+- A simple Python program to input sentence and count letters of each word in sentence  and store letter and it's length in dictionary
+- Implemented using input(), for loop, len(), split()  and dictionary
+   
  ## Connect
 Learning daily and pushing code consistently.
 
