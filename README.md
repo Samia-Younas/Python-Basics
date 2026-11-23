@@ -149,7 +149,12 @@ To get an internship and become a Python Developer.
 - Built letter_counter.py
 - A simple Python program to input sentence and count letters of each word in sentence  and store letter and it's length in dictionary
 - Implemented using input(), for loop, len(), split()  and dictionary
-   
+
+## 📅 Day 26 Progress
+- Built phone_book.py
+- A simple Python program shows menu to add, search and delete a name from dictionary
+- Implemented  using input(), match case, if and for-else
+- Fixed bug: Used else with for instead of if
  ## Connect
 Learning daily and pushing code consistently.
 
