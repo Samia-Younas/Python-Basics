@@ -1,5 +1,6 @@
 #Python-Basics🦆
 My Python learning journey - from basics to advanced.
+
 ## 📚 What I am Learning
 - even/odd checker, vowel counter
 - loops, multiplication table, patterns
@@ -155,6 +156,7 @@ To get an internship and become a Python Developer.
 - A simple Python program shows menu to add, search and delete a name from dictionary
 - Implemented  using input(), match case, if and for-else
 - Fixed bug: Used else with for instead of if
+  
  ## Connect
 Learning daily and pushing code consistently.
 
