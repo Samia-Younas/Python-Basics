@@ -156,7 +156,13 @@ To get an internship and become a Python Developer.
 - A simple Python program shows menu to add, search and delete a name from dictionary
 - Implemented  using input(), match case, if and for-else
 - Fixed bug: Used else with for instead of if
-  
+
+## 📅 Day 27 Progress
+- Built grocery_price_calculator.py
+- A simple Python program shows a menu of different grocery items, takes item weights as input and calculates total bill
+- Implemented using dictionary, input(), match case and if
+- Fixed bug: Used grocery items in quotes like "Sugar" instead of Sugar, while matching with grocery items to get price
+   
  ## Connect
 Learning daily and pushing code consistently.
 
