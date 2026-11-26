@@ -162,6 +162,11 @@ To get an internship and become a Python Developer.
 - A simple Python program shows a menu of different grocery items, takes item weights as input and calculates total bill
 - Implemented using dictionary, input(), match case and if
 - Fixed bug: Used grocery items in quotes like "Sugar" instead of Sugar, while matching with grocery items to get price
+
+## 📅 Day 28 Progress
+- Built login_system.py
+- A simple Python validation program take user name and password to login
+- Implemented using dictionary, input(), if-else, for loop and .items()
    
  ## Connect
 Learning daily and pushing code consistently.
