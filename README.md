@@ -167,7 +167,12 @@ To get an internship and become a Python Developer.
 - Built login_system.py
 - A simple Python validation program take user name and password to login
 - Implemented using dictionary, input(), if-else, for loop and .items()
-   
+
+## 📅 Day 29 Progress
+- Built english_dictionary.py
+- A simple Python program to find meaning of a English word in Urdu
+- Implemented using dictionary, input(), for-else, if and .items()
+  
  ## Connect
 Learning daily and pushing code consistently.
 
