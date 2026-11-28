@@ -173,6 +173,11 @@ To get an internship and become a Python Developer.
 - A simple Python program to find meaning of a English word in Urdu
 - Implemented using dictionary, input(), for-else, if and .items()
   
+## 📅 Day 30 Progress
+- Built remove_duplicates.py
+- A simple Python program having duplicate values in list and store unique values in set
+- Implemented using list, set and for loop
+  
  ## Connect
 Learning daily and pushing code consistently.
 
