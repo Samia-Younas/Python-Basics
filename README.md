@@ -177,6 +177,11 @@ To get an internship and become a Python Developer.
 - Built remove_duplicates.py
 - A simple Python program having duplicate values in list and store unique values in set
 - Implemented using list, set and for loop
+
+## 📅 Day 31 Progress
+- Built common_elements.py
+- A simple Python program having two sets and shown only common elements in both sets using two different methods
+- Implemented using sets, for loop, lower() and '&' operator 
   
  ## Connect
 Learning daily and pushing code consistently.
