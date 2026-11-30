@@ -182,7 +182,11 @@ To get an internship and become a Python Developer.
 - Built common_elements.py
 - A simple Python program having two sets and shown only common elements in both sets using two different methods
 - Implemented using sets, for loop, lower() and '&' operator 
-  
+
+## 📅 Day 32 Progress
+- Built unique_word_finder.py
+- A simple Python program to store unique words of a paragraph into a set
+- Implemented using split(), for loops and set
  ## Connect
 Learning daily and pushing code consistently.
 
