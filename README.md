@@ -187,6 +187,13 @@ To get an internship and become a Python Developer.
 - Built unique_word_finder.py
 - A simple Python program to store unique words of a paragraph into a set
 - Implemented using split(), for loops and set
+
+## 📅 Day 33 Progress
+- Built union_intersection.py
+- A simple Python program to find find union, intersection and difference of two sets
+- Implemented using union(), intersection(), and difference() functions and also by logical way without using union(), and intersection()
+  using for loop, add(), f-string, and nested loop
+   
  ## Connect
 Learning daily and pushing code consistently.
 
