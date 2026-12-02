@@ -193,6 +193,12 @@ To get an internship and become a Python Developer.
 - A simple Python program to find find union, intersection and difference of two sets
 - Implemented using union(), intersection(), and difference() functions and also by logical way without using union(), and intersection()
   using for loop, add(), f-string, and nested loop
+
+## 📅 Day 34 Progress
+- Built check_present_students.py
+- A simple Python program store present students names in set, we enter name and show student is present or absent
+- Implemented using set, input and if-else
+  
    
  ## Connect
 Learning daily and pushing code consistently.
