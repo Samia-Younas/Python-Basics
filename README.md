@@ -198,6 +198,11 @@ To get an internship and become a Python Developer.
 - Built check_present_students.py
 - A simple Python program store present students names in set, we enter name and show student is present or absent
 - Implemented using set, input and if-else
+
+## 📅 Day 35 Progress
+- Built check_duplicate_emails.py
+- A simple Python program to check if enter email already exists
+- Implemented using input, for loop, if-else, continue and add()
   
    
  ## Connect
