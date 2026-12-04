@@ -203,7 +203,11 @@ To get an internship and become a Python Developer.
 - Built check_duplicate_emails.py
 - A simple Python program to check if enter email already exists
 - Implemented using input, for loop, if-else, continue and add()
-  
+ 
+## 📅 Day 36 Progress
+- Built age_try_except.py
+- A simple Python program to check age and handle invalid input without crashing
+- Implemented using input, try-except, ValueError, if-elif-else
    
  ## Connect
 Learning daily and pushing code consistently.
