@@ -208,7 +208,12 @@ To get an internship and become a Python Developer.
 - Built age_try_except.py
 - A simple Python program to check age and handle invalid input without crashing
 - Implemented using input, try-except, ValueError, if-elif-else
-   
+ 
+## 📅 Day 37 Progress   
+- Built division_calculator_try_except.py
+- A simple Python program input two numbers and perform division operation
+- Implemented using input, try-except, ValueError, if-elif-else
+  
  ## Connect
 Learning daily and pushing code consistently.
 
