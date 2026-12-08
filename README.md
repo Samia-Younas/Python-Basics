@@ -213,7 +213,12 @@ To get an internship and become a Python Developer.
 - Built division_calculator_try_except.py
 - A simple Python program input two numbers and perform division operation
 - Implemented using input, try-except, ValueError, if-elif-else
-  
+
+## 📅 Day 38 Progress
+- Built password_check_try_except_finally.py
+- Asks user for password, handles non-numeric input, always shows "Try again!"
+- Implemented using input and try-except-finally
+     
  ## Connect
 Learning daily and pushing code consistently.
 
