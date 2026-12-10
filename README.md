@@ -218,6 +218,12 @@ To get an internship and become a Python Developer.
 - Built password_check_try_except_finally.py
 - Asks user for password, handles non-numeric input, always shows "Try again!"
 - Implemented using input and try-except-finally
+
+## 📅 Day 39 Progress
+- Built file_io.py
+- Create File.txt, writes "File for write" into it, then reads and prints it back
+- Implemented using open(), write(), read(), close() in write and read modes
+  
      
  ## Connect
 Learning daily and pushing code consistently.
