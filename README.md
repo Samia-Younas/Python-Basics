@@ -225,6 +225,7 @@ To get an internship and become a Python Developer.
 - Implemented using open(), write(), read(), close() in write and read modes
 
 ## 📅 Day 40 Progress  
+-Built file_io_append.py
      
  ## Connect
 Learning daily and pushing code consistently.
