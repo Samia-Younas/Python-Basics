@@ -223,7 +223,8 @@ To get an internship and become a Python Developer.
 - Built file_io.py
 - Create File.txt, writes "File for write" into it, then reads and prints it back
 - Implemented using open(), write(), read(), close() in write and read modes
-  
+
+## 📅 Day 40 Progress  
      
  ## Connect
 Learning daily and pushing code consistently.
