@@ -5,5 +5,6 @@ file.close()
 print("Data added!")
 #Read
 file=open("File.txt","r")
-print(file.read())
+data=file.read()
+print(data)
 file.close()
