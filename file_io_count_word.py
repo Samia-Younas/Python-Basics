@@ -1,3 +1,4 @@
 f=open("File.txt","r")
 data=f.read()
 f.close
+word=input("Enter the word which you want to find out?")
