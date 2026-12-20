@@ -228,6 +228,9 @@ To get an internship and become a Python Developer.
 -Built file_io_append.py
 - Appends "It's file handling in Python" to File.txt without overwriting old data
 - Implemented using open(), write(), close() in append mode
+
+## 📅 Day 41 Progress  
+
      
  ## Connect
 Learning daily and pushing code consistently.
