@@ -232,7 +232,7 @@ To get an internship and become a Python Developer.
 ## 📅 Day 41 Progress
 - Built file_io_word_counter.py
 - Program to input a word and then find that word in file
-- Implemented using input, print, if-else and file handling
+- Implemented using input, print, if-else and file handling(open(), read(), close())
      
  ## Connect
 Learning daily and pushing code consistently.
