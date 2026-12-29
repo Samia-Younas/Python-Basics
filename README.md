@@ -230,7 +230,7 @@ To get an internship and become a Python Developer.
 - Implemented using open(), write(), close() in append mode
 
 ## 📅 Day 41 Progress
-- Built file_io_word_counter.py
+- Built file_io_find_word.py
 - Program to input a word and then find that word in file
 - Implemented using input, print, if-else and file handling(open(), read(), close())
      
