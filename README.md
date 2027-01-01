@@ -233,6 +233,8 @@ To get an internship and become a Python Developer.
 - Built file_io_find_word.py
 - Program to input a word and then find that word in file
 - Implemented using input, print, if-else and file handling(open(), read(), close())
+
+> 📚 Currently focused on final exams. Pausing daily push for 1 month, will resume after finals.
      
  ## Connect
 Learning daily and pushing code consistently.
